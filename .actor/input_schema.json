@@ -1,0 +1,15 @@
+{
+  "title": "SEO & AEO Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target URLs",
+      "type": "array",
+      "description": "List of HTTP(S) URLs to audit for SEO and AI Answer Engine Optimization (AEO) readiness.",
+      "editor": "stringList",
+      "default": ["https://example.com"]
+    }
+  },
+  "required": ["urls"]
+}
