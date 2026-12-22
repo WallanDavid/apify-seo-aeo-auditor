@@ -8,6 +8,7 @@
   "usesStandbyMode": false,
   "dockerfile": "./Dockerfile",
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "readme": "../README.md",
   "pricing": {
     "model": "PAY_PER_EVENT",
