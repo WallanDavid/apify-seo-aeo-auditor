@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "seo-aeo-auditor",
-  "title": "SEO & AEO (Answer Engine Optimization) Technical Site Auditor",
-  "description": "Audits websites for AI search readiness (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, OAI-SearchBot in robots.txt), JSON-LD schemas, canonical, OpenGraph, meta description, and H1/H2 hierarchy.",
+  "title": "SEO, GEO & AEO Technical Auditor — AI Crawler Check & JSON-LD (MCP)",
+  "description": "Fast SEO, GEO & AEO audit API and MCP tool. Checks robots.txt for GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, and Google-Extended, counts JSON-LD schemas, and validates canonical, OpenGraph, meta description, and H1/H2 tags. $0.01/URL, HTTP 200 only.",
   "version": "1.0",
   "buildTag": "latest",
   "usesStandbyMode": false,
